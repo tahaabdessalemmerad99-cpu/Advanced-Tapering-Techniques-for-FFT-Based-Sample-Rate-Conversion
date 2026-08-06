@@ -293,7 +293,7 @@ idx_ring = (F >= Fs_in/2) & ...
 
 MRBE = mean(abs(S(idx_ring,:)).^2,'all');
 
-fprintf('%-15s  Ering = %.6e\n', ttl, MRBE);
+fprintf('%-15s  MRBE = %.6e\n', ttl, MRBE);
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
