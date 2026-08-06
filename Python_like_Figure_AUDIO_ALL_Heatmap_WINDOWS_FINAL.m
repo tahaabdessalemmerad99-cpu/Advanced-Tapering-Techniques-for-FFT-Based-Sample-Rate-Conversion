@@ -291,9 +291,9 @@ ring_width = 200;
 idx_ring = (F >= Fs_in/2) & ...
            (F <= Fs_in/2 + ring_width);
 
-Ering = mean(abs(S(idx_ring,:)).^2,'all');
+MRBE = mean(abs(S(idx_ring,:)).^2,'all');
 
-fprintf('%-15s  Ering = %.6e\n', ttl, Ering);
+fprintf('%-15s  Ering = %.6e\n', ttl, MRBE);
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
