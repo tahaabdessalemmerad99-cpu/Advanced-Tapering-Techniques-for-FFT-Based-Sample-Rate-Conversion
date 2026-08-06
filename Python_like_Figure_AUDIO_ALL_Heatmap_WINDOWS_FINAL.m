@@ -283,7 +283,7 @@ for k = 1:6
     
     
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Ringing Energy (STFT)
+% Ringing Energy (STFT) "MRBE   % Mean Ringing Band Energy"
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 ring_width = 200;    
@@ -291,7 +291,7 @@ ring_width = 200;
 idx_ring = (F >= Fs_in/2) & ...
            (F <= Fs_in/2 + ring_width);
 
-Ering = sum(abs(S(idx_ring,:)).^2,'all') / nnz(idx_ring) / size(S,2);
+Ering = mean(abs(S(idx_ring,:)).^2,'all');
 
 fprintf('%-15s  Ering = %.6e\n', ttl, Ering);
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
