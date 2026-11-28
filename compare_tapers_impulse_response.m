@@ -45,7 +45,7 @@ tapers = {
     'Cosine',    'cosine';
     'Hann',      'hann';
     'Blackman',  'blackman';
-    'Chebyshev', {'chebwin',95.8};
+    'Chebyshev', {'chebwin',150};
     'DDC',       {'ddc',150};
 };
 
